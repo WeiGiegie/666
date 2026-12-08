@@ -1,9 +1,9 @@
 {
   "extraInfoMap": {},
   "model": {
-    "ticket": "1796616002120vfbkg",
-    "uid": 3258574,
-    "registerTime": 1796616001031,
+    "ticket": "1796702399313cheah",
+    "uid": 3259099,
+    "registerTime": 1796702399292,
     "vipExpiration": "",
     "vipLevel": 0,
     "vip": false,
@@ -16,6 +16,6 @@
   "redirectUrl": null,
   "resultCodeBean": "SUCCESS",
   "pickParams": {},
-  "upload_time": "2026-12-07T04:00:03.904Z",
-  "equipId": "c22661ced1fc412fb94f0ce3f68fd3ce"
+  "upload_time": "2026-12-08T04:00:01.646Z",
+  "equipId": "92f63732c8a94f5ebe3e690864591867"
 }
